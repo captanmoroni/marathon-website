@@ -1,10 +1,18 @@
 {
-  "fetchedAt": "2026-12-08T17:18:15.702Z",
+  "fetchedAt": "2026-12-09T02:57:22.883Z",
   "feed": "https://www.bungie.net/en/rss/News",
   "note": "Merged official-feed items with seeded sourced entries. Re-run `npm run ingest:news` to refresh.",
   "items": [
     {
       "id": "bungie-2026-12-08-0",
+      "date": "2026-12-08",
+      "title": "Marathon: Symbiosis Launch Blog",
+      "summary": "Marathon's transformation starts today",
+      "url": "https://www.bungie.net/7/en/News/Article/marathon_symbiosis_launch_blog",
+      "sourceName": "Bungie.net"
+    },
+    {
+      "id": "bungie-2026-12-08-1",
       "date": "2026-12-08",
       "title": "Marathon Update 1.3.0",
       "summary": "The one about Symbiosis",
@@ -12,7 +20,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-12-03-1",
+      "id": "bungie-2026-12-03-2",
       "date": "2026-12-03",
       "title": "Marathon: Symbiosis Update Preview",
       "summary": "Buffs, nerfs, QoL updates, and more",
@@ -20,7 +28,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-12-01-2",
+      "id": "bungie-2026-12-01-3",
       "date": "2026-12-01",
       "title": "Future of Marathon, Part 2",
       "summary": "Dev Insights Part 2 takes us deeper into Perimeter, shows off some new ways to play, and prepares you for the dangers that await you.",
@@ -28,7 +36,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-11-10-3",
+      "id": "bungie-2026-11-10-4",
       "date": "2026-11-10",
       "title": "Marathon Update 1.1.9.7",
       "summary": "The one about Ordnance Heist returning",
@@ -36,7 +44,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-11-10-4",
+      "id": "bungie-2026-11-10-5",
       "date": "2026-11-10",
       "title": "Marathon Symbiosis: Open Play Week and Crew Up Event",
       "summary": "Play with your friends during Open Play Week",
@@ -44,7 +52,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-10-27-5",
+      "id": "bungie-2026-10-27-6",
       "date": "2026-10-27",
       "title": "Marathon Update 1.1.9.6",
       "summary": "The one about the rogue dropship",
@@ -52,7 +60,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-10-20-6",
+      "id": "bungie-2026-10-20-7",
       "date": "2026-10-20",
       "title": "Marathon Update 1.1.9.5",
       "summary": "The one about Vault Breaker and C.A.R.R.I. returning",
@@ -60,7 +68,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-10-13-7",
+      "id": "bungie-2026-10-13-8",
       "date": "2026-10-13",
       "title": "Marathon Update 1.1.9.4",
       "summary": "The one about the CyberAcme contracts",
@@ -68,7 +76,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-10-08-8",
+      "id": "bungie-2026-10-08-9",
       "date": "2026-10-08",
       "title": "Marathon Update 1.1.9.3",
       "summary": "The one about Night Marsh crashes",
@@ -76,7 +84,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-10-06-9",
+      "id": "bungie-2026-10-06-10",
       "date": "2026-10-06",
       "title": "Marathon: Nightfall Refresh and Symbiosis Roadmap",
       "summary": "Our Evolution Begins",
@@ -84,7 +92,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-10-06-10",
+      "id": "bungie-2026-10-06-11",
       "date": "2026-10-06",
       "title": "Marathon Update 1.1.9.2",
       "summary": "The one about Nightfall Refresh",
@@ -92,7 +100,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-09-24-11",
+      "id": "bungie-2026-09-24-12",
       "date": "2026-09-24",
       "title": "The Future of Marathon",
       "summary": "What’s next for Marathon: Nightfall Refresh in October, Symbiosis in December, and more in March.",
@@ -100,7 +108,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-09-15-12",
+      "id": "bungie-2026-09-15-13",
       "date": "2026-09-15",
       "title": "Marathon Update 1.1.9.1",
       "summary": "The one about an Overflow issue",
@@ -108,7 +116,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-09-14-13",
+      "id": "bungie-2026-09-14-14",
       "date": "2026-09-14",
       "title": "Marathon Development Update - Nightfall Refresh and Symbiosis",
       "summary": "",
@@ -116,7 +124,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-09-01-14",
+      "id": "bungie-2026-09-01-15",
       "date": "2026-09-01",
       "title": "Marathon Update 1.1.9",
       "summary": "The one about Rook's inventory",
@@ -124,7 +132,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-08-25-15",
+      "id": "bungie-2026-08-25-16",
       "date": "2026-08-25",
       "title": "Marathon Update 1.1.5.5",
       "summary": "The one about the UESC Manifests",
@@ -132,7 +140,7 @@
       "sourceName": "Bungie.net"
     },
     {
-      "id": "bungie-2026-08-18-16",
+      "id": "bungie-2026-08-18-17",
       "date": "2026-08-18",
       "title": "Marathon Update 1.1.5.4",
       "summary": "The one about Ordnance Heist",
