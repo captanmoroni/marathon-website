@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:33:50.952Z",
+  "fetchedAt": "2026-12-18T02:54:47.169Z",
   "feed": "https://www.bungie.net/en/rss/News",
   "note": "Merged official-feed items with seeded sourced entries. Re-run `npm run ingest:news` to refresh.",
   "items": [
